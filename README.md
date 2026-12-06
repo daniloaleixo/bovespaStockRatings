@@ -1,5 +1,15 @@
 # Bovespa Stock Ratings
 
+> **⚠️ Projeto arquivado / Archived project**
+>
+> Este projeto não é mais mantido: o crawler lê as colunas do Fundamentus pela posição e
+> passou a gerar notas erradas depois que o site adicionou novas colunas. Use o sucessor
+> **[graham-screener](https://github.com/daniloaleixo/graham-screener)**, que faz o mesmo
+> ranking com uma única requisição e gera CSV e relatório HTML.
+>
+> This project is no longer maintained. Its successor is
+> **[graham-screener](https://github.com/daniloaleixo/graham-screener)**.
+
 Projeto de análise de dados fundamentalistas da Bovespa
 
 **If you like this project you can support me.**  
